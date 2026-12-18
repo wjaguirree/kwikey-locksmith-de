@@ -31,10 +31,10 @@ define('SERVICE_AREA_EMAIL_FOOTER', 'Serving Delaware and nearby Pennsylvania se
 
 define('MOBILE_HOURS_DISPLAY', 'Mon\xe2\x80\x93Thu & Sun 7 AM\xe2\x80\x9310 PM, Fri 7 AM\xe2\x80\x934:00 PM');
 
-define('SOCIAL_FACEBOOK', 'https://www.facebook.com/profile.php?id=61585926614213');
+define('SOCIAL_FACEBOOK', 'https://www.facebook.com/people/Kwikey-Locksmith/61585926614213/');
 define('SOCIAL_INSTAGRAM', 'https://www.instagram.com/kwikeylocksmith');
 define('SOCIAL_TIKTOK', 'https://www.tiktok.com/@kwikeylocksmith');
-define('SOCIAL_TWITTER', 'https://x.com/kwikeylocksmth');
+define('SOCIAL_TWITTER', 'https://x.com/kwikeylocksmith');
 define('SOCIAL_YOUTUBE', 'https://www.youtube.com/@kwikeylocksmith');
 define('SOCIAL_GOOGLE', 'https://maps.app.goo.gl/sp3bMYfiPH6bEife7');
 
